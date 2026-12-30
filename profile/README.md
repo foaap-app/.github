@@ -8,7 +8,7 @@ open-source issuers are reference implementations whose own authors say they are
 production.
 
 [cunho](https://github.com/foaap-app/cunho) is the production one. 416 requirements from EU law, the Architecture and Reference
-Framework and HAIP, each traced to its source and to the test that proves it. 4,412 tests.
+Framework and HAIP, each traced to its source and to the test that proves it. 4,413 tests.
 All five OpenID Foundation conformance plans pass. A line-by-line security review in November,
 every high finding fixed. It was attacked again in December: four gaps found and fixed, then three
 further rounds that found none. Lissi and Paradym store its credentials in their released apps;
