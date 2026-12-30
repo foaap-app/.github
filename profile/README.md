@@ -10,7 +10,7 @@ production.
 cunho is the production one. 416 requirements from EU law, the Architecture and Reference
 Framework and HAIP, each traced to its source and to the test that proves it. 4,412 tests.
 All five OpenID Foundation conformance plans pass. A line-by-line security review in November,
-every high finding fixed. Attacked again in December: four gaps found and fixed, then three
+every high finding fixed. It was attacked again in December: four gaps found and fixed, then three
 further rounds that found none. Lissi and Paradym store its credentials in their released apps;
 the EU reference OpenID4VCI library receives both the PID and the course certificate, in both
 formats.
@@ -21,4 +21,4 @@ Enclave and never leaving it, credentials encrypted on the device. Running on iP
 App Store next.
 
 Issuer: https://demo.foaap.app · Verifier: https://verify.foaap.app
-<br>FOAAP, Lda · Porto, Portugal · paulo@foaap.app
+<br>FOAAP, Lda · NIPC 519697014 · Porto, Portugal · paulo@foaap.app
